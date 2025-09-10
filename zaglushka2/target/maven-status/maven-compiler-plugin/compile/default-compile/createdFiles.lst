@@ -1,0 +1,5 @@
+com\example\zaglushka\model\RequestDTO.class
+com\example\zaglushka\model\ResponseDTO.class
+com\example\zaglushka\controller\MainController.class
+org\example\Main.class
+com\example\zaglushka\ZaglushkaApplication.class
